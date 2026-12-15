@@ -19,5 +19,5 @@ Android `TextToSpeechService` and voice manager for the Dengjen engine, written 
 # Git
 - Conventional Commit titles ending in `(#issue)` or `NO_ISSUE`.
 - Name branches `<type>/<issue>_<snake_case_description>` (`<issue>` is the bare number, e.g. `22`), or `<type>/NO_ISSUE_<snake_case_description>` when no issue exists.
-- Keep pre-existing issues out of the change; file an issue instead.
+- Keep pre-existing issues unrelated to the assigned issue out of the change; file an issue for them instead.
 - Releases are `vMAJOR.MINOR.PATCH` tags on `main` after the steps in `RELEASING.md`.
