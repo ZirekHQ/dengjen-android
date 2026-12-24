@@ -8,7 +8,7 @@
     }
   },
   "enabledPlugins": {
-    "jvm@ustekai-skills": true,
-    "kotlin@ustekai-skills": true
+    "jvm-standards@ustekai-skills": true,
+    "kotlin-standards@ustekai-skills": true
   }
 }
