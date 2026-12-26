@@ -12,6 +12,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    # Holds the upload keystore secrets: the environment allows only v* tags and waits for approval.
+    environment: release
     permissions:
       contents: write # gh release create
       id-token: write # build provenance attestation

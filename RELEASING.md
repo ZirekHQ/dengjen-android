@@ -7,7 +7,7 @@ git tag -a v0.1.0 -m "Dengjen for Android 0.1.0"
 git push origin v0.1.0
 ```
 
-`.github/workflows/release.yaml` then:
+`.github/workflows/release.yaml` then waits for a maintainer to approve the `release` environment, and the `google-play` environment before the upload. It:
 
 1. checks the tag matches `versionName`,
 2. builds and signs the release APK and app bundle with the upload key,
@@ -27,7 +27,7 @@ keytool -genkeypair -v -keystore upload.jks -alias upload -keyalg RSA -keysize 4
 base64 -w0 upload.jks
 ```
 
-Add these repository secrets (Settings, Secrets and variables, Actions):
+Add these secrets to the `release` environment (Settings, Environments, release), not to the repository or the organization:
 
 | Secret | Value |
 |---|---|
