@@ -74,5 +74,5 @@ dependencies {
     implementation(files("../libs/dengjen-android-core.aar", "../libs/dengjen-android-tts.aar"))
     testImplementation("junit:junit:4.13.2")
     // android.jar stubs org.json in unit tests; this supplies a working copy.
-    testImplementation("org.json:json:20260814")
+    testImplementation("org.json:json:20261213")
 }
